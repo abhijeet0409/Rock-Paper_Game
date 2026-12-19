@@ -12,9 +12,9 @@
    <button onclick="
     const number = Math.random();
     let computerMove = '';
-        if (number>=0 && number < 0.3){
+        if (number>=0 && number < 1 / 3){
        computerMove ='rock';
-    } else if(number>= 0.3 && number<= 0.6){
+    } else if(number < 2 / 3){
        computerMove ='paper';
     }else{
        computerMove ='Scissor';
@@ -27,23 +27,23 @@
     }else if(computerMove === 'Scissor'){
         result = 'Victory';
     }
-    alert(`Your move is Rock. Computer mover is ${computerMove}. You ${result}.`);
+    alert(`Your move is Rock. Computer move is ${computerMove}. You ${result}.`);
     "
     >Rock</button>
 
 
 
     <button onclick="
-    number = Math.random();
-    computerMove = '';
-       if (number>=0 && number < 0.3){
+    const number = Math.random();
+    let computerMove = '';
+       if (number>=0 && number < 1 / 3){
        computerMove ='rock';
-    } else if(number>= 0.3 && number<= 0.6){
+    } else if(number < 2 / 3){
        computerMove ='paper';
     }else{
        computerMove ='Scissor';
     }
-    result = '';
+    let result = '';
     if (computerMove === 'paper'){
         result = 'Tie';
     }else if(computerMove === 'Scissor'){
@@ -51,22 +51,22 @@
     }else if (computerMove === 'rock'){
         result = 'Victory';
     }
-    alert(`Your move is Paper. Computer mover is ${computerMove}. You ${result}.`);
+    alert(`Your move is Paper. Computer move is ${computerMove}. You ${result}.`);
     ">Paper</button>
 
 
 
     <button onclick="
-    number = Math.random();
-    computerMove = '';
-    if (number>=0 && number < 0.3){
+    const number = Math.random();
+    let computerMove = '';
+    if (number>=0 && number < 1 / 3){
     computerMove ='rock';
- } else if(number>= 0.3 && number<= 0.6){
+ } else if(number < 2 / 3){
     computerMove ='paper';
  }else{
     computerMove ='Scissor';
  }
- result = '';
+ let result = '';
  if (computerMove === 'Scissor'){
      result = 'Tie';
  }else if(computerMove === 'rock'){
@@ -74,7 +74,7 @@
  }else if (computerMove === 'paper'){
      result = 'Victory';
  }
- alert(`Your move is Scissor. Computer mover is ${computerMove}. You ${result}.`);
+ alert(`Your move is Scissor. Computer move is ${computerMove}. You ${result}.`);
  ">Scissor</button>
 
 
